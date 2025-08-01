@@ -1,0 +1,44 @@
+# CMake build directories
+/build/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/Makefile
+/install_manifest.txt
+
+# Object files and executables
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+*.exe
+*.out
+
+# IDE-specific
+.vscode/
+.idea/
+*.user
+*.suo
+*.vcxproj*
+*.xcodeproj/
+*.DS_Store
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.bak
+*.~*
+
+# Cache
+.cache/
+
+# Generated files
+compile_commands.json
+
+# Other
+tags
+*.iml
